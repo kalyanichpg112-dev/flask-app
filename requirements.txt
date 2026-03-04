@@ -1,0 +1,6 @@
+</>code
+flask
+Pytest
+
+Run on terminal
+This file tells Jenkins which packages to install.
